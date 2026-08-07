@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZIG⚡ZAG | Student Essentials</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">
+          <img src="zigzag.png" alt="ZIGZAG Logo">
+          <div class="brand">
+            <span class="zig">ZIG</span>
+            <span class="bolt" id="theme-toggle" role="button" title="Click to Toggle Light/Dark Mode">⚡</span>
+            <span class="zag">ZAG</span>
+          </div>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-icons">
+          <i class="fas fa-search" title="Search"></i>
+          <i class="fas fa-shopping-cart" title="Cart"></i>
+          <i class="fas fa-bars menu-btn" id="menu-btn" title="Toggle Menu"></i>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero container">
+    <div class="hero-text">
+      <h1>
+        Student Essentials
+        <span>At Lightning Speed.</span>
+      </h1>
+      <p style="text-align: center;">Shop quality backpacks, stationery, power banks, study lamps, phone accessories and more—all curated for students at affordable prices.</p>
+      
+      <div class="hero-buttons">
+        <a href="#products" class="btn primary">Shop Now</a>
+        <a href="#categories" class="btn secondary">Explore</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="hero.jpg" alt="Student Essentials">
+    </div>
+  </section>
+
+  <section id="categories" class="categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">OUR COLLECTIONS</span>
+        <h2>Shop by Category</h2>
+       <p style="text-align: center;">Find everything you need for campus life. From study essentials to everyday accessories, we've got you covered.</p>
+      </div>
+
+      <div class="category-grid">
+        <article class="category-card">
+          <div class="category-image">
+            <img src="stationary.jpg" alt="Stationery">
+          </div>
+          <div class="category-content">
+            <i class="fas fa-book category-icon"></i>
+            <h3>Stationary</h3>
+            <p>Notebooks, pens, markers, folders and everything for productive studying.</p>
+            <a href="#" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="category-card">
+          <div class="category-image">
+            <img src="backpack.jpg" alt="Backpacks">
+          </div>
+          <div class="category-content">
+            <i class="fas fa-briefcase category-icon"></i>
+            <h3>Backpacks</h3>
+            <p>Stylish and durable backpacks built for lectures and travel.</p>
+            <a href="#" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="category-card">
+          <div class="category-image">
+            <img src="powerbank.jpg" alt="Power Banks">
+          </div>
+          <div class="category-content">
+            <i class="fas fa-bolt category-icon"></i>
+            <h3>Power Banks</h3>
+            <p>Stay powered throughout your day with reliable portable charging.</p>
+            <a href="#" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="category-card">
+          <div class="category-image">
+            <img src="phone.jpg" alt="Phone Accessories">
+          </div>
+          <div class="category-content">
+            <i class="fas fa-mobile-screen-button category-icon"></i>
+            <h3>Phone Accessories</h3>
+            <p>Cases, chargers, earphones, screen protectors and more.</p>
+            <a href="#" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="category-card">
+          <div class="category-image">
+            <img src="studylamp.jpg" alt="Study Lamps">
+          </div>
+          <div class="category-content">
+            <i class="fas fa-lightbulb category-icon"></i>
+            <h3>Study Lamps</h3>
+            <p>Bright LED lamps designed for comfortable late-night studying.</p>
+            <a href="#" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="category-card">
+          <div class="category-image">
+            <img src="skincare.jpg" alt="Personal Care">
+          </div>
+          <div class="category-content">
+            <i class="fas fa-pump-soap category-icon"></i>
+            <h3>Personal Care</h3>
+            <p>Daily essentials to keep you fresh, healthy and confident on campus.</p>
+            <a href="#" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="featured-products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">BEST SELLERS</span>
+        <h2>Featured Products</h2>
+        <p>Explore some of our most popular student essentials, selected for quality, affordability, and everyday convenience.</p>
+      </div>
+
+      <div class="products-grid">
+        <article class="product-card">
+          <span class="product-badge">NEW</span>
+          <div class="product-image">
+            <img src="campingbag.jpg" alt="Campus Backpacks">
+          </div>
+          <div class="product-content">
+            <span class="product-category">Backpacks</span>
+            <h3>Campus Backpack</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>Spacious, lightweight and durable enough for lectures and daily commuting.</p>
+            <div class="product-footer">
+              <span class="price">₦18,500</span>
+              <button class="cart-btn"><i class="fas fa-cart-shopping"></i> Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <span class="product-badge">HOT</span>
+          <div class="product-image">
+            <img src="powerbank.jpg" alt="Power Bank">
+          </div>
+          <div class="product-content">
+            <span class="product-category">Electronics</span>
+            <h3>20,000mAh Power Bank</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i>
+            </div>
+            <p>Fast charging power bank with long battery life for busy students.</p>
+            <div class="product-footer">
+              <span class="price">₦15,000</span>
+              <button class="cart-btn"><i class="fas fa-cart-shopping"></i> Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <span class="product-badge">SALE</span>
+          <div class="product-image">
+            <img src="studylamp.jpg" alt="Study Lamp">
+          </div>
+          <div class="product-content">
+            <span class="product-category">Study Essentials</span>
+            <h3>LED Study lamp </h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+            </div>
+            <p>Adjustable brightness with eye-comfort lighting for late-night reading.</p>
+            <div class="product-footer">
+              <span class="price">₦9,000</span>
+              <button class="cart-btn"><i class="fas fa-cart-shopping"></i> Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <span class="product-badge">BEST</span>
+          <div class="product-image">
+            <img src="headphones.jpg" alt="Wireless Headphones">
+          </div>
+          <div class="product-content">
+            <span class="product-category">Audio</span>
+            <h3>Wireless Headphones</h3>
+            <div class="product-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>Crystal-clear sound with all-day battery life for studying and relaxation.</p>
+            <div class="product-footer">
+              <span class="price">₦13,500</span>
+              <button class="cart-btn"><i class="fas fa-cart-shopping"></i> Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="view-products">
+        <a href="#" class="btn primary">View All Products <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-us" class="why-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">WHY CHOOSE US</span>
+        <h2>Built For Students, Designed For Convenience</h2>
+        <p>At ZIG⚡ZAG, we understand student life. That's why we've created a shopping experience that's simple, affordable, and reliable.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Lightning Fast Delivery</h3>
+          <p>Get your everyday essentials delivered quickly, saving you valuable study time.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-wallet"></i></div>
+          <h3>Student-Friendly Prices</h3>
+          <p>Affordable products carefully selected to fit every student's budget.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-award"></i></div>
+          <h3>Quality Guaranteed</h3>
+          <p>Every product is chosen for durability, performance and value for money.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-mobile-screen-button"></i></div>
+          <h3>Mobile Friendly</h3>
+          <p>Enjoy a smooth shopping experience on your phone, tablet or desktop anytime.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-box-open"></i></div>
+          <h3>Curated Essentials</h3>
+          <p>No unnecessary browsing. We focus only on products students actually use every day.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-headset"></i></div>
+          <h3>Reliable Support</h3>
+          <p>Friendly customer support ready to help whenever you need assistance.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="video-ad" class="video-ad-section">
+    <div class="container">
+      <div class="video-ad-container">
+        <div class="video-ad-info">
+          <span class="section-tag">FEATURED PROMO</span>
+          <h2>Experience ZIG⚡ZAG in Action</h2>
+          <p>
+            See how ZIG⚡ZAG delivers top-quality student essentials right to your campus doorstep. Watch our quick promo video to explore exclusive student deals!
+          </p>
+          <a href="#products" class="btn primary">Shop Featured Items <i class="fas fa-shopping-bag"></i></a>
+        </div>
+
+        <div class="video-wrapper">
+
+  <video id="myVideo" controls poster="hero.jpg" preload="metadata">
+    <source src="videos.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <button onclick="makeFullscreen()">
+    ⛶ Fullscreen
+  </button>
+
+</div>
+
+<script>
+function makeFullscreen() {
+  const video = document.getElementById("myVideo");
+
+  if (!document.fullscreenElement) {
+    if (video.requestFullscreen) {
+      video.requestFullscreen();
+    } else if (video.webkitRequestFullscreen) {
+      video.webkitRequestFullscreen();
+    }
+  } else {
+    document.exitFullscreen();
+  }
+}
+</script>
+
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-image">
+        <img src="about.jpg" alt="Students Shopping at ZIGZAG">
+      </div>
+      <div class="about-content">
+        <span class="section-tag">ABOUT US</span>
+        <h2>Making Student Shopping Smarter & Easier</h2>
+        <p>ZIG⚡ZAG is a modern student-focused online storefront created to make shopping for everyday essentials simple, affordable and stress-free.</p>
+        <p>Instead of searching through thousands of unrelated products, students can quickly discover carefully selected essentials that support campus life, productivity and convenience.</p>
+
+        <div class="about-features">
+          <div class="about-item"><i class="fas fa-check-circle"></i> <span>Curated Student Essentials</span></div>
+          <div class="about-item"><i class="fas fa-check-circle"></i> <span>Modern Shopping Experience</span></div>
+          <div class="about-item"><i class="fas fa-check-circle"></i> <span>Affordable Everyday Prices</span></div>
+          <div class="about-item"><i class="fas fa-check-circle"></i> <span>Responsive Across All Devices</span></div>
+        </div>
+
+        <a href="#products" class="btn primary">Start Shopping <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">TESTIMONIALS</span>
+        <h2>What Students Are Saying</h2>
+        <p>Trusted by students who value convenience, affordability, and quality.</p>
+      </div>
+
+      <div class="testimonial-grid">
+        <article class="testimonial-card">
+          <div class="testimonial-profile">
+            <img src="student.jpg" alt="Student">
+            <div>
+              <h3>Sarah Johnson</h3>
+              <span>University Student</span>
+            </div>
+          </div>
+          <div class="testimonial-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"ZIG⚡ZAG made it incredibly easy to find everything I needed before resumption. The shopping experience feels simple and modern."</p>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-profile">
+            <img src="student3.jpg" alt="Student">
+            <div>
+              <h3>David Williams</h3>
+              <span>Engineering Student</span>
+            </div>
+          </div>
+          <div class="testimonial-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p>"The clean interface helped me find products quickly. Everything feels organized and student-friendly."</p>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="testimonial-profile">
+            <img src="student2.jpg" alt="Student">
+            <div>
+              <h3>Grace Michael</h3>
+              <span>College Student</span>
+            </div>
+          </div>
+          <div class="testimonial-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"I love how the products are focused on students instead of overwhelming me with thousands of unrelated items."</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="newsletter" class="newsletter">
+    <div class="container">
+      <div class="newsletter-box">
+        <div class="newsletter-content">
+          <span class="section-tag">STAY UPDATED</span>
+          <h2>Get Student Deals Before Everyone Else ⚡</h2>
+          <p>Subscribe to ZIG⚡ZAG and receive updates about new products, exclusive offers, and student-friendly deals.</p>
+        </div>
+
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email address" required>
+          <button type="submit">Subscribe <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <img src="zigzag.png" alt="ZIGZAG Logo">
+            <span>ZIG<span>⚡</span>ZAG</span>
+          </a>
+          <p>ZIG⚡ZAG makes student shopping simple, affordable and convenient by providing quality everyday essentials in one place.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="#">Stationery</a></li>
+            <li><a href="#">Backpacks</a></li>
+            <li><a href="#">Electronics</a></li>
+            <li><a href="#">Study Essentials</a></li>
+            <li><a href="#">Personal Care</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Contact Us</h3>
+          <ul class="contact-list">
+            <li><i class="fas fa-envelope"></i> support@zigzag.com</li>
+            <li><i class="fas fa-phone"></i> +234 800 000 0000</li>
+            <li><i class="fas fa-location-dot"></i> Lagos, Nigeria</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 ZIG⚡ZAG. All Rights Reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
